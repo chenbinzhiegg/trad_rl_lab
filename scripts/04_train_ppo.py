@@ -20,6 +20,7 @@ def main():
     parser.add_argument("--outdir", type=str, default=str(ROOT / "outputs"))
     parser.add_argument("--tb-log", type=str, default=str(ROOT / "outputs" / "tb"))
     parser.add_argument("--run-name", type=str, default="ppo_cartpole")
+    parser.add_argument("--save-name", type=str, default="ppo_cartpole")
     args = parser.parse_args()
 
     outdir = Path(args.outdir)
@@ -43,7 +44,7 @@ def main():
         tensorboard_log=args.tb_log,
     )
     model.learn(total_timesteps=args.steps, tb_log_name=args.run_name)
-    path = outdir / "ppo_cartpole"
+    path = outdir / args.save_name
     model.save(str(path))
     print("Saved model:", str(path) + ".zip")
     print("TensorBoard logs:", args.tb_log)
