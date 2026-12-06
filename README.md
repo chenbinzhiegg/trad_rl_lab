@@ -5,6 +5,8 @@
 > 目标不是把算法跑通，而是能回答：这条曲线说明什么？哪个指标变好/变坏？为什么？
 >
 > 完整 10 周学习计划见：`/home/egg/trae-artifacts/学习计划_传统vsRL.md`
+>
+> **最新实验报告**：[在线版](https://chenbinzhiegg.github.io/trad_rl_lab/report/) ｜ [Markdown 版](docs/report.md)
 
 ---
 
@@ -88,7 +90,9 @@ trad_rl_lab/
 │   ├── 曲线阅读指南.md
 │   ├── TensorBoard怎么看.md
 │   ├── GitHub创建仓库教程.md
-│   └── 每周PPT模板.md
+│   ├── 每周PPT模板.md
+│   ├── report.md               # 实验报告（GitHub 直接可读）
+│   └── report/                 # 实验报告排版版（HTML + 图片）
 └── outputs/                     # 运行结果
     └── tb/                      # TensorBoard 日志
 ```
